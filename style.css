@@ -1,0 +1,437 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #fffafc;
+    color: #222;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    color: white;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #ffd369;
+}
+
+.menu-btn{
+    display: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero-section{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+
+    background: linear-gradient(
+    -45deg,
+    #141e30,
+    #243b55,
+    #4b134f,
+    #c94b4b
+    );
+
+    background-size: 400% 400%;
+    animation: gradient 12s ease infinite;
+}
+
+@keyframes gradient{
+
+    0%{
+        background-position: 0% 50%;
+    }
+
+    50%{
+        background-position: 100% 50%;
+    }
+
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+}
+
+.hero-content{
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.b{
+    display: block;
+}
+
+.hero-content p{
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+.hero-content button{
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 40px;
+    background: #ffd369;
+    color: black;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-content button:hover{
+    transform: translateY(-5px);
+}
+
+/* GENERAL */
+
+section{
+    padding: 80px 8%;
+}
+
+section h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.8rem;
+}
+
+/* INPUT */
+
+.input-box{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+#date{
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+#sub{
+    padding: 12px 20px;
+    border: none;
+    background: #4b134f;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RESULT BOX */
+
+.result-box{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4b134f;
+}
+
+/* ZODIAC CARDS */
+
+.lgcard{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.card{
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card.active{
+    background: linear-gradient(135deg,#4b134f,#c94b4b);
+    color: white;
+}
+
+.card img{
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    transition: 0.6s;
+}
+
+.card:hover img{
+    transform: scale(1.1) rotateY(360deg);
+}
+
+.card h3{
+    margin-bottom: 10px;
+}
+
+.card p{
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+/* PLANS */
+
+.plan-heading{
+    margin-bottom: 50px;
+}
+
+.mega{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sub-card{
+    width: 300px;
+    padding: 40px 25px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.sub-card:hover{
+    transform: scale(1.05);
+}
+
+.sub-card:nth-child(1){
+    background: linear-gradient(135deg,#ff9966,#ff5e62);
+}
+
+.sub-card:nth-child(2){
+    background: linear-gradient(135deg,#36d1dc,#5b86e5);
+}
+
+.sub-card:nth-child(3){
+    background: linear-gradient(135deg,#834d9b,#d04ed6);
+}
+
+.arrow-line{
+    width: 70px;
+    height: 2px;
+    background: white;
+    margin: 20px auto;
+}
+
+.sub-card h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.select-btn{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* CONTACT */
+
+.form-wrapper{
+    background: #f7f7f7;
+}
+
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+
+.subtitle{
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.form-row{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.input-group{
+    flex: 1;
+    min-width: 250px;
+}
+
+.input-group label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #333;
+    background: transparent;
+    outline: none;
+}
+
+/* FOOTER */
+
+.footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.footer h2{
+    margin-bottom: 15px;
+}
+
+.footer p{
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.footer-links{
+    margin: 25px 0;
+}
+
+.footer-links a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.footer-links a:hover{
+    color: #ffd369;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .lgcard{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .hero-content h1{
+        font-size: 3rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .nav-links{
+        position: absolute;
+        top: 80px;
+        right: -100%;
+        width: 220px;
+        background: #111;
+        flex-direction: column;
+        padding: 30px;
+        transition: 0.4s;
+    }
+
+    .nav-links.active{
+        right: 0;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+
+    .hero-content h1{
+        font-size: 2.5rem;
+    }
+}
+
+@media(max-width:600px){
+
+    .lgcard{
+        grid-template-columns: 1fr;
+    }
+
+    section h1{
+        font-size: 2rem;
+    }
+
+    .hero-content h1{
+        font-size: 2rem;
+    }
+
+    .hero-content p{
+        font-size: 0.95rem;
+    }
+}
